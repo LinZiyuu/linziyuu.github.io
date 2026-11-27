@@ -1,0 +1,6 @@
+{% assign institution = site.data.institutions[include.name] %}
+{% if institution %}
+  <span class="institution-logo institution-logo--{{ institution.id }}" aria-hidden="true">
+    <img src="{{ institution.logo | relative_url }}" alt="" width="32" height="32" loading="lazy">
+  </span>
+{% endif %}

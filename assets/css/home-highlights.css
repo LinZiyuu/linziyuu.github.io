@@ -1,0 +1,142 @@
+.home-highlights {
+  margin-top: 2rem;
+}
+.home-highlights-list {
+  margin: 1rem 0 0;
+}
+.home-highlights-row {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.home-highlights-row dt {
+  font-weight: 500;
+}
+.home-highlights-row dd,
+.home-highlights-row p {
+  margin: 0;
+}
+.highlight-with-logo {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.talk-title {
+  font-weight: 500;
+}
+.talk-logo {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  background: white;
+  border-radius: 3px;
+}
+.talk-logo img {
+  display: block;
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+@media (max-width: 575px) {
+  .home-highlights-row {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}
+.home-background {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+}
+.home-background h2 {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  border-bottom: 1px solid var(--global-divider-color);
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+  scroll-margin-top: 80px;
+}
+.institution-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.institution-entry {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  gap: 10px;
+  padding: 4px 0;
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+.institution-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.institution-name {
+  font-weight: 500;
+  min-width: 0;
+}
+.institution-date {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.institution-date,
+.institution-note {
+  color: var(--global-text-color-light);
+  font-size: 0.75rem;
+}
+.institution-note p {
+  margin: 0;
+}
+.institution-logo {
+  display: inline-block;
+  position: relative;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  overflow: hidden;
+  vertical-align: middle;
+  background: white;
+  border-radius: 3px;
+}
+.institution-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.institution-logo--tsinghua img {
+  object-fit: cover;
+  transform: scale(1.35);
+}
+.institution-logo--ntu img {
+  width: auto;
+  max-width: none;
+  height: 28px;
+}
+.institution-logo--ntu {
+  height: 28px;
+}
+.institution-logo--fzu img {
+  position: absolute;
+  width: 88px;
+  max-width: none;
+  height: auto;
+  left: -33px;
+  top: -2.75px;
+}
+.cv .institution-logo {
+  margin-right: 0.5rem;
+}
+@media (max-width: 767px) {
+  .home-background {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

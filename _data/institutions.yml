@@ -1,0 +1,18 @@
+National University of Singapore:
+  id: nus
+  logo: /assets/img/institutions/nus.png
+Singapore Management University:
+  id: smu
+  logo: /assets/img/institutions/smu.png
+Tsinghua University:
+  id: tsinghua
+  logo: /assets/img/institutions/tsinghua.jpg
+Nanyang Technological University:
+  id: ntu
+  logo: /assets/img/institutions/ntu-logo.png
+Fuzhou University:
+  id: fzu
+  logo: /assets/img/institutions/fzu-logo.png
+Fujian Agriculture and Forestry University:
+  id: fafu
+  logo: /assets/img/institutions/fafu.jpg

@@ -1,0 +1,17 @@
+- id: talks
+  title: Talks
+  items:
+    - date: "2025"
+      logo: /assets/img/blackhat.png
+      text: "CDN Cannon: Exploiting CDN Back-to-Origin Strategies for Amplification Attacks"
+      venue: In the Black Hat Asia
+      link: https://www.blackhat.com/asia-25/briefings/schedule/index.html#cdn-cannon-exploiting-cdn-back-to-origin-strategies-for-amplification-attacks-43932
+- id: honors
+  title: Honors
+  items:
+    - date: "2026.09"
+      text: 1st Prize, Geely Global Automotive Cybersecurity Challenge
+    - date: "2024.01"
+      text: Best Paper Award, 2024 2nd International Conference on Big Data and Privacy Computing.
+    - date: "2022.12"
+      text: 3rd Place of TEE Track in 2022 World Privacy-Preserving Computing Competition (WPPCC)

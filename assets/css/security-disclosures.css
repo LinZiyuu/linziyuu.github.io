@@ -1,0 +1,61 @@
+.home-security {
+  margin-top: 2.5rem;
+}
+.security-disclosures {
+  font-size: 1rem;
+}
+.security-disclosures .cve-category {
+  margin-bottom: 1rem;
+}
+.security-disclosures summary {
+  cursor: pointer;
+}
+.security-disclosures .cve-category-summary {
+  padding: 0.65rem 0;
+}
+.security-disclosures .cve-category-summary h3 {
+  display: inline;
+  margin: 0;
+  font-size: 1.2rem;
+}
+.security-disclosures .cve-count {
+  display: inline-block;
+  margin-left: 0.5rem;
+  color: var(--global-text-color-light);
+  font-size: 0.85rem;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.security-disclosures .cve-project {
+  border-bottom: 1px solid var(--global-divider-color);
+}
+.security-disclosures .cve-project summary {
+  padding: 0.65rem 0;
+  font-weight: 500;
+}
+.security-disclosures summary:hover {
+  color: var(--global-theme-color);
+}
+.security-disclosures .cve-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin: 0;
+  padding: 0.2rem 0 1rem;
+  list-style: none;
+}
+.security-disclosures .cve-list li {
+  margin: 0;
+  padding: 0;
+}
+.security-disclosures .cve-list a,
+.security-disclosures .zdi-id {
+  display: inline-block;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+.security-disclosures a:focus-visible,
+.security-disclosures summary:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 3px;
+}

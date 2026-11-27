@@ -1,0 +1,64 @@
+cv:
+  name: Ziyu Lin (林子瑜)
+  label: PhD Student
+  email: ziyu.lin@ntu.edu.sg
+  location: Singapore
+  summary: My research centers on agent security and AI infrastructure security. I combine program analysis and runtime testing to uncover security flaws in agent workflows and ML frameworks that process untrusted model artifacts. I also work on cellular network security and network security.
+  social_networks:
+    - network: GitHub
+      username: LinZiyuu
+    - network: LinkedIn
+      username: ziyu-lin-123383337
+  sections:
+    Education:
+      - institution: Nanyang Technological University
+        location: Singapore
+        studyType: PhD
+        start_date: 2026-01
+        end_date: present
+        highlights:
+          - "Advisors: Prof. XiaoFeng Wang and Prof. Wei Dong."
+      - institution: Fuzhou University
+        location: China
+        studyType: Master's degree
+        start_date: 2022-09
+        end_date: 2025-06
+      - institution: Fujian Agriculture and Forestry University
+        location: China
+        studyType: Undergraduate
+        start_date: 2018-09
+        end_date: 2022-06
+    Experience:
+      - company: National University of Singapore
+        position: Research Assistant
+        start_date: 2025-05
+        end_date: 2025-11
+        summary: Supervised by [Prof. Sikdar Biplab](https://cde.nus.edu.sg/ece/staff/biplab-sikdar/).
+      - company: Singapore Management University
+        position: Research Assistant
+        start_date: 2024-05
+        end_date: 2025-05
+        summary: Supervised by [Prof. Robert Deng](http://www.mysmu.edu/faculty/robertdeng/).
+      - company: Tsinghua University
+        position: Research Assistant
+        start_date: 2023-01
+        end_date: 2024-05
+        summary: Supervised by [Prof. Jianjun Chen](https://www.jianjunchen.com/).
+    Awards:
+      - title: 1st Prize
+        date: 2026-09
+        awarder: Geely Global Automotive Cybersecurity Challenge
+      - title: Chinese National Scholarship
+        date: 2024-10
+      - title: Best Paper Award
+        date: 2024-01
+        awarder: 2024 2nd International Conference on Big Data and Privacy Computing
+      - title: 3rd Place, TEE Track
+        date: 2022-12
+        awarder: World Privacy-Preserving Computing Competition (WPPCC)
+    Talks:
+      - bullet:
+          "[**CDN Cannon: Exploiting CDN Back-to-Origin Strategies for Amplification Attacks**](https://www.blackhat.com/asia-25/briefings/schedule/index.html#cdn-cannon-exploiting-cdn-back-to-origin-strategies-for-amplification-attacks-43932)
+          — Black Hat Asia 2025. Ziyu Lin and Zhiwei Lin."
+  address:
+    city: Singapore

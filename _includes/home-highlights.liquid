@@ -1,0 +1,66 @@
+<link rel="stylesheet" href="{{ '/assets/css/home-highlights.css' | relative_url }}">
+{% for section in site.data.home_highlights %}
+  {% if section.id == 'experience' %}{% continue %}{% endif %}
+  <section class="home-highlights" aria-labelledby="{{ section.id }}">
+    <h2 id="{{ section.id }}">{{ section.title }}</h2>
+    <dl class="home-highlights-list">
+      {% for item in section.items %}
+        <div class="home-highlights-row">
+          <dt>{{ item.date }}</dt>
+          <dd
+            {% if item.logo %}
+              class="highlight-with-logo"
+            {% endif %}
+          >
+            {% if item.logo %}
+              <span class="talk-logo"><img src="{{ item.logo | relative_url }}" alt="" width="22" height="22"></span>
+            {% endif %}
+            <div>
+              <div
+                {% if item.venue %}
+                  class="talk-title"
+                {% endif %}
+              >
+                {{ item.text | markdownify }}
+              </div>
+              {% if item.venue %}
+                <div class="periodical">
+                  <em>{{ item.venue }}</em>, {{ item.date }}
+                  <a href="{{ item.link }}">[Link]</a>
+                </div>
+              {% endif %}
+            </div>
+          </dd>
+        </div>
+      {% endfor %}
+    </dl>
+  </section>
+{% endfor %}
+<div class="home-background">
+  {% assign background_sections = 'Experience,Education' | split: ',' %}
+  {% for title in background_sections %}
+    <section class="home-highlights" aria-labelledby="{{ title | downcase }}">
+      <h2 id="{{ title | downcase }}">{{ title }}</h2>
+      <ul class="institution-list">
+        {% for entry in site.data.cv.cv.sections[title] %}
+          {% assign institution_name = entry.company | default: entry.institution %}
+          <li class="institution-entry">
+            {% include institution-logo.liquid name=institution_name %}
+            <div class="institution-details">
+              <div class="institution-heading">
+                <span class="institution-name">{{ institution_name }}</span>
+                <span class="institution-date">
+                  {{ entry.start_date | replace: '-', '.' }} – {{ entry.end_date | replace: '-', '.' | replace: 'present', 'Present' }}
+                </span>
+              </div>
+              <div>{{ entry.position | default: entry.studyType }}</div>
+              {% if entry.summary %}
+                <div class="institution-note">{{ entry.summary | markdownify }}</div>
+              {% endif %}
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endfor %}
+</div>
