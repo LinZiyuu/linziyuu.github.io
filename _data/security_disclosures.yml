@@ -2,9 +2,6 @@
 # AI CVE identifiers and project attribution supplied by Ziyu Lin.
 - name: Telecom Infrastructure
   id: telecom-infrastructure
-  description: CVEs from our iFinder research on LTE/5G core networks, covering GTP-C and PFCP.
-  source_url: https://linziyuu.github.io/iFinder-Website/
-  source_label: iFinder project and vulnerability details
   projects:
     - name: Open5GS
       cves:
@@ -100,7 +97,6 @@
 
 - name: AI Infrastructure
   id: ai-infrastructure
-  description: CVEs in machine learning frameworks and tooling.
   expanded: true
   projects:
     - name: Keras
@@ -111,6 +107,37 @@
         - CVE-2026-13124
         - CVE-2026-13263
         - CVE-2026-14284
+        - CVE-2026-18339
     - name: Hugging Face Transformers
       cves:
         - CVE-2026-9856
+      zdi:
+        - ZDI-CAN-32552
+    - name: Apache Airflow
+      cves:
+        - CVE-2026-33264
+    # Original five IDs verified against GitHub advisories credited to LinZiyuu.
+    # Additional 12837–12929 IDs supplied by Ziyu Lin and matched to repair PRs.
+    - name: NLTK
+      cves:
+        - CVE-2026-12061
+        - CVE-2026-12072
+        - CVE-2026-12074
+        - CVE-2026-12075
+        - CVE-2026-12837
+        - CVE-2026-12839
+        - CVE-2026-12840
+        - CVE-2026-12861
+        - CVE-2026-12864
+        - CVE-2026-12867
+        - CVE-2026-12868
+        - CVE-2026-12870
+        - CVE-2026-12871
+        - CVE-2026-12873
+        - CVE-2026-12886
+        - CVE-2026-12890
+        - CVE-2026-12919
+        - CVE-2026-12926
+        - CVE-2026-12928
+        - CVE-2026-12929
+        - CVE-2026-54293

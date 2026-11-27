@@ -1,32 +1,37 @@
 {% assign cve_total = 0 %}
+{% assign zdi_total = 0 %}
 {% for category in site.data.security_disclosures %}
   {% for project in category.projects %}
     {% assign cve_total = cve_total | plus: project.cves.size %}
+    {% assign zdi_total = zdi_total | plus: project.zdi.size %}
   {% endfor %}
 {% endfor %}
 <div class="security-disclosures">
-  <p><strong>{{ cve_total }} CVEs</strong> across telecom and AI infrastructure, including collaborative research.</p>
+  <p><strong>{{ cve_total }} CVEs{% if zdi_total > 0 %} · {{ zdi_total }} ZDI{% endif %}</strong></p>
   {% for category in site.data.security_disclosures %}
     {% assign category_total = 0 %}
+    {% assign category_zdi_total = 0 %}
     {% for project in category.projects %}
       {% assign category_total = category_total | plus: project.cves.size %}
+      {% assign category_zdi_total = category_zdi_total | plus: project.zdi.size %}
     {% endfor %}
     <section class="cve-category" aria-labelledby="{{ category.id }}">
-      <h2 id="{{ category.id }}">{{ category.name }} <span class="cve-count">{{ category_total }} CVEs</span></h2>
-      <p>{{ category.description }}</p>
-      {% if category.source_url %}
-        <p><a href="{{ category.source_url }}">{{ category.source_label }}</a></p>
-      {% endif %}
+      <details class="cve-category-details"{% if category.expanded %} open{% endif %}>
+        <summary class="cve-category-summary"><h2 id="{{ category.id }}">{{ category.name }}</h2> <span class="cve-count">{{ category_total }} CVEs{% if category_zdi_total > 0 %} · {{ category_zdi_total }} ZDI{% endif %}</span></summary>
       {% for project in category.projects %}
         <details class="cve-project"{% if category.expanded %} open{% endif %}>
-          <summary>{{ project.name }} <span class="cve-count">{{ project.cves.size }} {% if project.cves.size == 1 %}CVE{% else %}CVEs{% endif %}</span></summary>
-          <ul class="cve-list" aria-label="{{ project.name }} CVEs">
+          <summary>{{ project.name }} <span class="cve-count">{{ project.cves.size }} {% if project.cves.size == 1 %}CVE{% else %}CVEs{% endif %}{% if project.zdi.size > 0 %} · {{ project.zdi.size }} ZDI{% endif %}</span></summary>
+          <ul class="cve-list" aria-label="{{ project.name }} security records">
             {% for cve in project.cves %}
               <li><a href="https://www.cve.org/CVERecord?id={{ cve }}">{{ cve }}</a></li>
+            {% endfor %}
+            {% for zdi in project.zdi %}
+              <li><span class="zdi-id">{{ zdi }}</span></li>
             {% endfor %}
           </ul>
         </details>
       {% endfor %}
+      </details>
     </section>
   {% endfor %}
 </div>
