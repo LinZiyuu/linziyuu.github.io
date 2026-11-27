@@ -53,6 +53,11 @@ Hi! I am Ziyu Lin (林子瑜 in Chinese). I am a first-year PhD student in the C
   - **Ziyu Lin**, Zhiwei Lin, Run Guo, Jianjun Chen, Mingming Zhang, Ximeng Liu, Tianhao Yang, Zhuoran Cao, Robert H. Deng
   - This paper is about automatically detecting Domain Verification vulnerabilities in CDN.
 
+# 🛡️ Security Disclosures
+{: #security-disclosures }
+
+{% include security-disclosures.html %}
+
 # 📝 Talks
 - [CDN Cannon: Exploiting CDN Back-to-Origin Strategies for Amplification Attack](https://www.blackhat.com/asia-25/briefings/schedule/index.html#cdn-cannon-exploiting-cdn-back-to-origin-strategies-for-amplification-attacks-43932)
   - **Ziyu Lin**, Zhiwei Lin

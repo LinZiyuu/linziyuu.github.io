@@ -1,0 +1,116 @@
+# Telecom CVEs: https://linziyuu.github.io/iFinder-Website/ (retrieved 2026-11-27).
+# AI CVE identifiers and project attribution supplied by Ziyu Lin.
+- name: Telecom Infrastructure
+  id: telecom-infrastructure
+  description: CVEs from our iFinder research on LTE/5G core networks, covering GTP-C and PFCP.
+  source_url: https://linziyuu.github.io/iFinder-Website/
+  source_label: iFinder project and vulnerability details
+  projects:
+    - name: Open5GS
+      cves:
+        - CVE-2025-14953
+        - CVE-2025-14954
+        - CVE-2025-14955
+        - CVE-2025-15417
+        - CVE-2025-15418
+        - CVE-2025-15419
+        - CVE-2025-15528
+        - CVE-2025-15529
+        - CVE-2025-15530
+        - CVE-2025-15531
+        - CVE-2025-15532
+        - CVE-2025-15539
+        - CVE-2025-65559
+        - CVE-2025-66781
+        - CVE-2025-66782
+        - CVE-2025-66783
+        - CVE-2025-66784
+        - CVE-2025-66785
+        - CVE-2026-1521
+        - CVE-2026-1522
+        - CVE-2026-1586
+        - CVE-2026-1587
+        - CVE-2026-1736
+        - CVE-2026-1737
+        - CVE-2026-1738
+        - CVE-2026-2062
+        - CVE-2026-2517
+        - CVE-2026-2521
+        - CVE-2026-2522
+        - CVE-2026-2523
+        - CVE-2026-2524
+        - CVE-2026-36887
+        - CVE-2026-36888
+        - CVE-2026-36889
+        - CVE-2026-36890
+        - CVE-2026-36891
+        - CVE-2026-36892
+        - CVE-2026-36893
+        - CVE-2026-36894
+    - name: OpenAirInterface
+      cves:
+        - CVE-2025-65560
+        - CVE-2025-66777
+        - CVE-2025-66778
+        - CVE-2025-66779
+        - CVE-2025-66780
+        - CVE-2026-36880
+        - CVE-2026-36881
+        - CVE-2026-36882
+        - CVE-2026-36883
+        - CVE-2026-36884
+        - CVE-2026-36885
+        - CVE-2026-36895
+        - CVE-2026-36896
+        - CVE-2026-36897
+        - CVE-2026-36898
+        - CVE-2026-36899
+        - CVE-2026-36900
+        - CVE-2026-36901
+    - name: free5GC
+      cves:
+        - CVE-2025-65561
+        - CVE-2025-65562
+        - CVE-2026-1682
+        - CVE-2026-1683
+        - CVE-2026-1684
+        - CVE-2026-1973
+        - CVE-2026-1974
+        - CVE-2026-1975
+        - CVE-2026-1976
+        - CVE-2026-2525
+        - CVE-2026-25501
+        - CVE-2026-26025
+    - name: SD-Core
+      cves:
+        - CVE-2025-15156
+        - CVE-2025-65563
+        - CVE-2025-65564
+        - CVE-2025-65565
+        - CVE-2025-65566
+        - CVE-2025-65567
+        - CVE-2025-65568
+    - name: eUPF
+      cves:
+        - CVE-2025-66771
+        - CVE-2025-66772
+        - CVE-2025-66773
+        - CVE-2025-66775
+        - CVE-2025-66776
+
+- name: AI Infrastructure
+  id: ai-infrastructure
+  description: CVEs in machine learning frameworks and tooling.
+  expanded: true
+  projects:
+    - name: Keras
+      cves:
+        - CVE-2026-13118
+        - CVE-2026-13120
+        - CVE-2026-13123
+        - CVE-2026-13124
+        - CVE-2026-13263
+        - CVE-2026-14284
+    - name: Hugging Face Transformers
+      cves:
+        - CVE-2026-9856

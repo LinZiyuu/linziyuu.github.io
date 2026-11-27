@@ -1,0 +1,32 @@
+{% assign cve_total = 0 %}
+{% for category in site.data.security_disclosures %}
+  {% for project in category.projects %}
+    {% assign cve_total = cve_total | plus: project.cves.size %}
+  {% endfor %}
+{% endfor %}
+<div class="security-disclosures">
+  <p><strong>{{ cve_total }} CVEs</strong> across telecom and AI infrastructure, including collaborative research.</p>
+  {% for category in site.data.security_disclosures %}
+    {% assign category_total = 0 %}
+    {% for project in category.projects %}
+      {% assign category_total = category_total | plus: project.cves.size %}
+    {% endfor %}
+    <section class="cve-category" aria-labelledby="{{ category.id }}">
+      <h2 id="{{ category.id }}">{{ category.name }} <span class="cve-count">{{ category_total }} CVEs</span></h2>
+      <p>{{ category.description }}</p>
+      {% if category.source_url %}
+        <p><a href="{{ category.source_url }}">{{ category.source_label }}</a></p>
+      {% endif %}
+      {% for project in category.projects %}
+        <details class="cve-project"{% if category.expanded %} open{% endif %}>
+          <summary>{{ project.name }} <span class="cve-count">{{ project.cves.size }} {% if project.cves.size == 1 %}CVE{% else %}CVEs{% endif %}</span></summary>
+          <ul class="cve-list" aria-label="{{ project.name }} CVEs">
+            {% for cve in project.cves %}
+              <li><a href="https://www.cve.org/CVERecord?id={{ cve }}">{{ cve }}</a></li>
+            {% endfor %}
+          </ul>
+        </details>
+      {% endfor %}
+    </section>
+  {% endfor %}
+</div>

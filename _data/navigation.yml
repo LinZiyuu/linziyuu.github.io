@@ -9,6 +9,9 @@ main:
   - title: "Publications"
     url: "/#-publications"
 
+  - title: "CVEs"
+    url: "/#security-disclosures"
+
   - title: "Honors and Awards"
     url: "/#-honors-and-awards"
 

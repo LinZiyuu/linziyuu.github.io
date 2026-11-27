@@ -1,0 +1,66 @@
+.security-disclosures {
+  font-size: 1.15rem;
+
+  .cve-category {
+    margin-bottom: 1.5rem;
+
+    h2 {
+      margin-top: 1.5rem;
+    }
+
+    p {
+      margin-bottom: 0.75rem;
+    }
+  }
+
+  .cve-count {
+    display: inline-block;
+    margin-left: 0.5rem;
+    color: $dark-gray;
+    font-size: 1rem;
+    font-weight: normal;
+    white-space: nowrap;
+  }
+
+  .cve-project {
+    border-bottom: 1px solid $border-color;
+
+    summary {
+      padding: 0.75rem 0;
+      cursor: pointer;
+      font-weight: bold;
+
+      &:hover {
+        color: $link-color;
+      }
+    }
+  }
+
+  .cve-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin: 0;
+    padding: 0 0 1rem;
+    list-style: none;
+
+    li {
+      margin: 0;
+      padding: 0;
+    }
+
+    a {
+      display: inline-block;
+      padding: 0.15rem 0;
+      font-size: 1rem;
+      white-space: nowrap;
+    }
+  }
+
+  a:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid $link-color;
+    outline-offset: 3px;
+  }
+}
+
