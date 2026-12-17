@@ -43,9 +43,12 @@
             <summary>
               {{ project.name }}
               <span class="cve-count">
-                {{- project.cves.size }}
-                {% if project.cves.size == 1 %}CVE{% else %}CVEs{% endif -%}
-                {%- if project.zdi.size > 0 %} · {{ project.zdi.size }} ZDI{% endif -%}
+                {%- if project.cves.size > 0 -%}
+                  {{ project.cves.size }}
+                  {% if project.cves.size == 1 %}CVE{% else %}CVEs{% endif -%}
+                  {%- if project.zdi.size > 0 %} · {% endif -%}
+                {%- endif -%}
+                {%- if project.zdi.size > 0 %}{{ project.zdi.size }} ZDI{% endif -%}
               </span>
             </summary>
             <ul class="cve-list" aria-label="{{ project.name }} security records">

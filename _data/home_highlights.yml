@@ -15,3 +15,8 @@
       text: Best Paper Award, 2024 2nd International Conference on Big Data and Privacy Computing.
     - date: "2022.12"
       text: 3rd Place of TEE Track in 2022 World Privacy-Preserving Computing Competition (WPPCC)
+- id: service
+  title: Service
+  items:
+    - date: "2027"
+      text: "Artifact Evaluation Committee Member, [USENIX Security](https://www.usenix.org/conference/usenixsecurity27#organizers)"

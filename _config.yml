@@ -9,7 +9,7 @@ description:
 footer_text: Powered by <a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
 keywords: Ziyu Lin, agent security, AI infrastructure security, cellular network security, network security
 lang: en
-icon: 🛡️
+icon: ntu-favicon.png
 apple_touch_icon: null
 url: https://linziyuu.github.io
 baseurl: ""
