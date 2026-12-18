@@ -141,6 +141,10 @@
         - CVE-2026-12928
         - CVE-2026-12929
         - CVE-2026-54293
+    # https://github.com/jupyter/nbconvert/security/advisories/GHSA-pjvx-prjx-h659
+    - name: Jupyter nbconvert
+      cves:
+        - CVE-2026-114140
     - name: NVIDIA NeMo Speech
       zdi:
         - ZDI-CAN-34305
