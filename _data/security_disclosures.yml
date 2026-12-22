@@ -145,6 +145,9 @@
     - name: Jupyter nbconvert
       cves:
         - CVE-2026-114140
+    - name: vLLM
+      cves:
+        - CVE-2026-130684
     - name: NVIDIA NeMo Speech
       zdi:
         - ZDI-CAN-34305
