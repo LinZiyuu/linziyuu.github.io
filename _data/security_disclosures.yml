@@ -111,20 +111,45 @@
     - name: Hugging Face Transformers
       cves:
         - CVE-2026-9856
+        - CVE-2026-10614
+        - CVE-2026-12498
+        - CVE-2026-12499
+        - CVE-2026-15224
+        - CVE-2026-15225
       zdi:
         - ZDI-CAN-32552
     - name: Apache Airflow
       cves:
         - CVE-2026-33264
-    # Original five IDs verified against GitHub advisories credited to LinZiyuu.
-    # Additional 12837–12929 IDs supplied by Ziyu Lin and matched to repair PRs.
+    # CVE-2026-54293: https://github.com/nltk/nltk/security/advisories/GHSA-p4gq-832x-fm9v
     - name: NLTK
       cves:
         - CVE-2026-12061
         - CVE-2026-12072
         - CVE-2026-12074
         - CVE-2026-12075
+        - CVE-2026-12637
+        - CVE-2026-12638
+        - CVE-2026-12639
+        - CVE-2026-12640
+        - CVE-2026-12641
+        - CVE-2026-12642
+        - CVE-2026-12674
+        - CVE-2026-12675
+        - CVE-2026-12676
+        - CVE-2026-12677
+        - CVE-2026-12678
+        - CVE-2026-12790
+        - CVE-2026-12791
+        - CVE-2026-12792
+        - CVE-2026-12829
+        - CVE-2026-12830
+        - CVE-2026-12831
+        - CVE-2026-12833
+        - CVE-2026-12835
+        - CVE-2026-12836
         - CVE-2026-12837
+        - CVE-2026-12838
         - CVE-2026-12839
         - CVE-2026-12840
         - CVE-2026-12861
@@ -140,6 +165,22 @@
         - CVE-2026-12926
         - CVE-2026-12928
         - CVE-2026-12929
+        - CVE-2026-14576
+        - CVE-2026-14577
+        - CVE-2026-14578
+        - CVE-2026-14579
+        - CVE-2026-14588
+        - CVE-2026-14589
+        - CVE-2026-14590
+        - CVE-2026-14591
+        - CVE-2026-14593
+        - CVE-2026-14594
+        - CVE-2026-14595
+        - CVE-2026-14597
+        - CVE-2026-14598
+        - CVE-2026-14599
+        - CVE-2026-15363
+        - CVE-2026-15364
         - CVE-2026-54293
     # https://github.com/jupyter/nbconvert/security/advisories/GHSA-pjvx-prjx-h659
     - name: Jupyter nbconvert
