@@ -118,6 +118,7 @@
         - CVE-2026-15225
       zdi:
         - ZDI-CAN-32552
+        - ZDI-CAN-34306
     - name: Apache Airflow
       cves:
         - CVE-2026-33264
@@ -192,6 +193,9 @@
     - name: NVIDIA NeMo Speech
       zdi:
         - ZDI-CAN-34305
+    # https://github.com/sgl-project/sglang/security/advisories/GHSA-5jxr-6mc9-56hw
     - name: SGLang
+      cves:
+        - CVE-2026-111392
       zdi:
         - ZDI-CAN-34429
