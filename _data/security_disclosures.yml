@@ -1,4 +1,4 @@
-# Telecom CVEs: https://linziyuu.github.io/iFinder-Website/ (retrieved 2026-11-27).
+# Original telecom CVEs: https://linziyuu.github.io/iFinder-Website/ (retrieved 2026-11-27).
 # AI CVE identifiers and project attribution supplied by Ziyu Lin.
 - name: Telecom Infrastructure
   id: telecom-infrastructure
@@ -64,6 +64,18 @@
         - CVE-2026-36899
         - CVE-2026-36900
         - CVE-2026-36901
+        - CVE-2026-159363
+        - CVE-2026-159364
+        - CVE-2026-159365
+        - CVE-2026-159538
+        - CVE-2026-159539
+        - CVE-2026-159540
+        - CVE-2026-159653
+        - CVE-2026-159654
+        - CVE-2026-159655
+        - CVE-2026-159656
+        - CVE-2026-159657
+        - CVE-2026-159662
     - name: free5GC
       cves:
         - CVE-2025-65561
@@ -78,6 +90,25 @@
         - CVE-2026-2525
         - CVE-2026-25501
         - CVE-2026-26025
+        # https://github.com/advisories?query=credit%3ALinZiyuu
+        - CVE-2026-32937
+        - CVE-2026-42083
+        - CVE-2026-44315
+        - CVE-2026-44316
+        - CVE-2026-44317
+        - CVE-2026-44318
+        - CVE-2026-44319
+        - CVE-2026-44320
+        - CVE-2026-44321
+        - CVE-2026-44322
+        - CVE-2026-44323
+        - CVE-2026-44324
+        - CVE-2026-44325
+        - CVE-2026-44326
+        - CVE-2026-44327
+        - CVE-2026-44328
+        - CVE-2026-44329
+        - CVE-2026-44330
     - name: SD-Core
       cves:
         - CVE-2025-15156
@@ -94,6 +125,10 @@
         - CVE-2025-66773
         - CVE-2025-66775
         - CVE-2025-66776
+    - name: Dotouch XproUPF
+      cves:
+        - CVE-2026-8232
+        - CVE-2026-8233
 
 - name: AI Infrastructure
   id: ai-infrastructure
